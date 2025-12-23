@@ -1,0 +1,71 @@
+/* 全局样式 */
+
+/* 滚动条样式 */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #dcdfe6;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #c0c4cc;
+}
+
+::-webkit-scrollbar-track {
+  background-color: #f5f5f5;
+}
+
+/* 卡片阴影 */
+.el-card {
+  border-radius: 8px;
+  box-shadow: 0 2px 12px 0 rgba(0, 0, 0, 0.05);
+}
+
+/* 按钮组间距 */
+.el-button + .el-button {
+  margin-left: 10px;
+}
+
+/* 表格样式优化 */
+.el-table {
+  font-size: 14px;
+}
+
+.el-table th {
+  background-color: #fafafa;
+  color: #333;
+  font-weight: 600;
+}
+
+/* 表单样式 */
+.el-form-item {
+  margin-bottom: 20px;
+}
+
+/* 对话框样式 */
+.el-dialog {
+  border-radius: 8px;
+}
+
+.el-dialog__header {
+  border-bottom: 1px solid #f0f0f0;
+  padding: 20px 20px 15px;
+}
+
+.el-dialog__body {
+  padding: 20px;
+}
+
+.el-dialog__footer {
+  border-top: 1px solid #f0f0f0;
+  padding: 15px 20px 20px;
+}
+
+/* 分页样式 */
+.el-pagination {
+  margin-top: 20px;
+}
